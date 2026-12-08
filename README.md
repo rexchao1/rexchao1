@@ -1,59 +1,35 @@
-<h1>Hi, I'm Rex!</h1>
-- <b>I am studying CS at UCLA, and outside of that I build anything and everything!</b>
+# Rex Chao
 
-<h2>Updates!</h2>
-- <b>Check out my take on a <a href="https://github.com/rexchao1/not-so-simple-software-factory">Software Factory</a> --></b>
+UCLA student (class of 2028 or 2029) and software engineer. Coursework is math-heavy and includes COM SCI 33. I build student tools and mobile apps.
 
-  - Total AI workflow pipeline
-  - Orchestrator: plans alongside you, operates the factories.
-  - Light factory: loops planning and critiquing rounds, then bubbles down into small tasks.
-  - Dark factory: decided work goes in, pull request out.
+## What I'm working on
 
-<h2>👨‍💻 Projects:</h2>
+**Software Engineering Intern, [StudioApp.ai](https://studioapp.ai)** (remote, since Oct 2026)
 
-- <b>Http Live Streamer!!! <a href="https://github.com/rexchao1/fetch">Fetch</a> --></b>
-  - Seamlessly stream or play any content from a video player web link
-  - Plays straight to a minimal macOS desktop app
-  - Skip all those online ads :)
+- Pre-launch security: authentication and access control
+- Shared React frontend for the iOS and Android apps
+- CI pipeline that translates the product automatically
 
-- <b>AI Front Desk</b>
-  - Minnie: Insurance Calling
-    - Auto-dials dental insurance payers and bridges in staff once a rep picks up
-    - Local-first, human-in-the-loop, with PHI kept off the cloud
-    - Python, Twilio, real-time audio detection, and a local LLM parser
-  - Minnie: Payer Portals
-    - Automates insurance eligibility checks across payer portals
-    - Delta, MetLife, Cigna, Ameritas
-    - Python, Playwright browser automation, and pluggable payer adapters
+**Software Engineering Intern, Photon Commerce** (Summer 2026)
 
-- <b>Personal AI Agent</b>
-  - Autonomous Agent Framework: Hermes
-    - Solo agent that manages my family's calendar, events, and daily tasks
-    - Runs agents in parallel or delegates them one at a time
-    - Plugs into the terminal, web, files, and APIs (GitHub, Google, Apple)
-    - Modular skills it can pick up on the fly
-    - Remembers my preferences and household details across sessions
-    - Schedules background tasks and sends updates over Telegram
+Debugged MCP connectors and traced failures to auth flows.
 
-- <b>Machine Learning</b>
-  - [Generative Adversarial Network: HuskyBot](https://github.com/rexchao1/husky_bot.git)
-    - Discord Server Bot
-    - [Add it to your Server!](https://discord.gg/nZK3fMkdfc)
+## Featured projects
 
-- <b>Unity Game Design</b>
-  - [PC Game: Illuminatey](https://github.com/Aldicodi/Iluminatey)
-    - Game to encourage sustainability
-    - Collaborated with friends
-    - [Video example:](https://drive.google.com/file/d/1bwwiGD8iWKAeIs6TH-ErqJtGuUHDQfQu/view)
+- **[Edition](https://editionnotes.com)**: iPad notes app for students, organized by class, with Apple Pencil. Formerly Marble.
+- **Panel: Agentic Dashboard** (iPhone): Any personal AI agent writes live trackers and dashboards. Panel has no AI of its own.
+- **lifetrack**: iPhone app for tracking anything you want to keep up with, with dashboards, reminders, and summaries.
+- **growth**: Ad tool that makes, scores, and uploads paid social ads.
+- **[Laoshu](https://github.com/rexchao1/Laoshu)**: Offline iPhone app for learning Chinese vocabulary by HSK level, with spaced review.
+- **[Fetch](https://github.com/rexchao1/Fetch)**: macOS app that plays a web video stream locally and refreshes that stream's auth.
+- **[not-so-simple-software-factory](https://github.com/rexchao1/not-so-simple-software-factory)**: Plan with an agent, then a local server turns decided work into pull requests.
+- **[ROB](https://github.com/rexchao1/ROB)**: Robot game master for a table of friends. Runs Mafia, Imposter, and Wavelength. LA Hacks 2026.
+- **[CatCart](https://github.com/rexchao1/CatCart)**: iPhone endless runner about a cat in a shopping cart.
 
-- <b>Python Project</b>
-  - [Python Turtle Game: Chess](https://github.com/rexchao1/Chess.git)
-    - Working two-player chess game
-    - [Try it out!](https://trinket.io/python/c715f1a638)
+## Tech
 
+Swift and SwiftUI, TypeScript and React, Python, and Go. Also MCP, Postgres, and CI.
 
-[<img align="left" alt="RexChao | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="RexChao | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+## Contact
 
-[twitter]: https://twitter.com/rexchao1
-[instagram]: https://www.instagram.com/rex_chao1/
+[GitHub](https://github.com/rexchao1)
